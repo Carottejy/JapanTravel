@@ -11,6 +11,12 @@ export interface Release {
  *  (et mettre à jour "version" dans package.json). */
 export const RELEASES: Release[] = [
   {
+    version: "2.5.3",
+    date: "2026-12-13",
+    titre: "Fennec House",
+    notes: ["Nouvelle fiche à Tokyo : Fennec House, le café des fennecs de Shin-Ōkubo. Le catalogue compte 290 lieux."],
+  },
+  {
     version: "2.5.2",
     date: "2026-11-02",
     titre: "Plan plus lisible",
